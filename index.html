@@ -28,7 +28,8 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0
 .logo{width:40px;height:40px;border-radius:11px;background:#0b2016;border:2px solid var(--g);display:flex;align-items:flex-end;justify-content:center;gap:4px;padding:7px}
 .logo i{display:block;width:6px;background:var(--g);border-radius:2px}
 .pill{white-space:nowrap;background:var(--g);color:#04140b;font-weight:900;font-size:13px;padding:8px 16px;border-radius:999px;text-decoration:none}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:34px 0 70px;position:relative}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;grid-template-areas:"intro form" "more form";column-gap:44px;align-items:center;padding:34px 0 70px;position:relative}
+.intro{grid-area:intro;align-self:end}.more{grid-area:more;align-self:start}.form-card{grid-area:form}
 .kicker{display:inline-block;border:1px solid var(--g2);background:#0a2015;color:var(--g);font-weight:800;font-size:13px;padding:7px 13px;border-radius:999px;margin-bottom:18px;letter-spacing:.5px}
 h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02;font-weight:900;letter-spacing:-1.5px;margin-bottom:18px}
 h1 em{font-style:normal;color:var(--g)}
@@ -85,7 +86,7 @@ section{padding:72px 0}
 .final a{display:inline-block;background:var(--g);color:#04140b;text-decoration:none;font-weight:900;padding:17px 34px;border-radius:14px;font-size:18px}
 footer{padding:36px 0 50px;color:#6f9a82;font-size:13px;text-align:center}
 footer a{color:#8fbfa3}
-@media(max-width:860px){.brand{font-size:12px;letter-spacing:2px}.logo{width:34px;height:34px}.hero{grid-template-columns:1fr;gap:28px;padding-top:10px}.for{grid-template-columns:1fr}section{padding:54px 0}}
+@media(max-width:860px){.brand{font-size:12px;letter-spacing:2px}.logo{width:34px;height:34px}.hero{grid-template-columns:1fr;grid-template-areas:"intro" "form" "more";row-gap:22px;padding-top:10px}.lead{font-size:17px}.for{grid-template-columns:1fr}section{padding:54px 0}}
 </style>
 </head>
 <body>
@@ -98,9 +99,11 @@ footer a{color:#8fbfa3}
   </nav>
 
   <div class="hero">
-   <div>
+   <div class="intro">
     <span class="kicker">FREE · 7 DAYS · 10 MINUTES A DAY</span>
     <h1>Stop guessing.<br>Learn to <em>read the market</em> before you trade.</h1>
+   </div>
+   <div class="more">
     <p class="lead">The free 7-Day Trader Playbook: one short, practical lesson in your inbox every day. By day 7 you'll have a real trade plan, not a hunch.</p>
     <ul class="ticks">
      <li>Read any chart in 5 minutes: trend, support and resistance</li>
@@ -192,7 +195,7 @@ footer a{color:#8fbfa3}
   <details><summary>Do I need any experience?</summary><p>No. Day 1 starts from the very beginning. If you already trade, the risk-sizing and trade-plan days are where most people level up.</p></details>
   <details><summary>Who runs this?</summary><p>Josh, the creator behind the Josh's Finance and BeforeTheTrade channels on YouTube, where he breaks down charts, catalysts and key levels.</p></details>
   <details><summary>Is this financial advice?</summary><p>No. Everything here is education. You make your own decisions, and trading involves risk, including the loss of money.</p></details>
-  <details><summary>How do I stop the emails?</summary><p>Reply "unsubscribe" to any email and you won't get another one.</p></details>
+  <details><summary>How do I stop the emails?</summary><p>Every email has a one-click unsubscribe link at the bottom, or just reply "unsubscribe".</p></details>
  </div>
 </section>
 

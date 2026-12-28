@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://free.beforethetrade.com/sitemap.xml
